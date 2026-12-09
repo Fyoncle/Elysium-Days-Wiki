@@ -26,7 +26,7 @@ h6 .icon {
 }
 
 .sidebar-content {
-  background: #1e2030; /* Macchiato mantle */
+  background: #181825;
   border-radius: 16px;
   padding: 1rem;
   margin: 0;
@@ -36,7 +36,7 @@ h6 .icon {
 }
 
 :root[data-theme="light"] .sidebar-content {
-  background: #e6e9ef; /* Latte mantle */
+  background: #e6e9ef;
 }
 
 .sidebar-content a {
@@ -51,7 +51,7 @@ h6 .icon {
 }
 
 .sidebar-content a:hover {
-  background-color: #181825;
+  background-color: #494d64;
 }
 :root[data-theme="light"] .sidebar-content a:hover {
   background-color: #ccd0da;
