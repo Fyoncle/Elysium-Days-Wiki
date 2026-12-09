@@ -26,13 +26,17 @@ h6 .icon {
 }
 
 .sidebar-content {
-  background: color-mix(in srgb, var(--sl-color-bg) 90%, black);
+  background: #1e2030; /* Macchiato mantle */
   border-radius: 16px;
   padding: 1rem;
   margin: 0;
   border: 1px solid var(--sl-color-hairline);
   overflow: hidden;
   height: calc(100% - 2rem);
+}
+
+:root[data-theme="light"] .sidebar-content {
+  background: #e6e9ef; /* Latte mantle */
 }
 
 .sidebar-content a {
@@ -47,12 +51,14 @@ h6 .icon {
 }
 
 .sidebar-content a:hover {
-  background-color: rgb(44, 57, 90);
-  color: var(--sl-color-white);
+  background-color: #494d64;
+}
+:root[data-theme="light"] .sidebar-content a:hover {
+  background-color: #ccd0da;
 }
 
 .sidebar-content a[aria-current="page"] {
-  background-color: color-mix(in srgb, var(--sl-color-accent) 15%, var(--ctp-surface1, #494d64));
+  background-color: color-mix(in srgb, var(--sl-color-accent) 25%, transparent);
   color: var(--sl-color-text-accent);
 }
 
@@ -67,6 +73,6 @@ h6 .icon {
 }
 
 .social-icons svg {
-  width: 2rem !important;
-  height: 2rem !important;
+  width: 1.8rem !important;
+  height: 1.8rem !important;
 }
