@@ -51,7 +51,7 @@ h6 .icon {
 }
 
 .sidebar-content a:hover {
-  background-color: #494d64;
+  background-color: #181825;
 }
 :root[data-theme="light"] .sidebar-content a:hover {
   background-color: #ccd0da;
