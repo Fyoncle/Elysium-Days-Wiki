@@ -7,7 +7,7 @@ import UnoCSS from "unocss/astro";
 
 export default defineConfig({
   site: "https://wiki.fyoncle.com",
-  base: "/",
+  base: "/Elysium-Days-Wiki",
   integrations: [
     UnoCSS(),
     Icons({
