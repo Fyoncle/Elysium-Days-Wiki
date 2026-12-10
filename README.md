@@ -1,1 +1,1 @@
-The repository that powers https://fyoncle.github.io/Elysium-Days/
+The repository that powers https://wiki.fyoncle.com/Elysium-Days-Wiki/

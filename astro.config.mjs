@@ -6,8 +6,8 @@ import UnoCSS from "unocss/astro";
 // https://astro.build/config
 
 export default defineConfig({
-  site: "https://fyoncle.github.io",
-  base: "/Elysium-Days",
+  site: "https://wiki.fyoncle.com",
+  base: "/Elysium-Days-Wiki",
   integrations: [
     UnoCSS(),
     Icons({
@@ -20,7 +20,7 @@ export default defineConfig({
             tag: "meta",
             attrs: {
               property: "og:image",
-              content: "https://fyoncle.github.io/Elysium-Days/banner.png",
+              content: "https://wiki.fyoncle.com/Elysium-Days-Wiki/banner.png",
             },
           },
           {
