@@ -216,6 +216,14 @@ site-search button,
   border-radius: var(--r-pill);
 }
 
+site-search button,
+site-search input,
+site-search .search-button {
+  border: none !important;
+  outline: none !important;
+  box-shadow: none !important;
+}
+
 .sl-markdown-content :not(pre) > code {
   padding: 0.1em 0.4em;
 
