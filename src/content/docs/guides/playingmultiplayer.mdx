@@ -8,8 +8,8 @@ import { Aside, Icon } from "@astrojs/starlight/components";
 
 With this method, you will have to choose a hosting and buy a server with a decent amount of specs. Here are some options:
 
-- [Kinetic Hosting (AFFILIATE LINK)](https://billing.kinetichosting.com/aff.php?aff=1616): Kinetic Hosting delivers great performance at a low price. I respect their values, especially the No AI stance, which means my modpack's players get dependable, human support.
-- [Exaroton](https://exaroton.com/): If you're only using it at times and not so often, Exaroton provides the best value in this case since it uses credits instead of monthly payment that only gets consumed when you use the server. Server also goes offline when no one is playing, and automatically launches again when someone tries to connect.
+- [Kinetic Hosting (Affiliate)](https://www.kinetichosting.com/modpacks/elysium-days/order): Kinetic Hosting delivers great performance at a low price. I respect their values, especially the No AI stance, which means my modpack's players get dependable, human support.
+- [Exaroton Hosting](https://exaroton.com/): If you're only using it at times and not so often, Exaroton provides the best value in this case since it uses credits instead of monthly payment that only gets consumed when you use the server. Server also goes offline when no one is playing, and automatically launches again when someone tries to connect, although [this article](https://support.exaroton.com/en/1136-start-your-server-automatically-when-a-player-joins) by Exaroton mentions the auto-launch feature might NOT work on modded environments like Elysium Days.
 - [Modrinth Hosting](https://modrinth.com/hosting): If you have a friend group that is very active and using the server a lot, then Modrinth definitely provides better value per month.
 
 ✅ Pros
@@ -24,9 +24,9 @@ With this method, you will have to choose a hosting and buy a server with a dece
 
 ---
 
-### <Icon name="laptop" color="var(--sl-color-text-accent)" /> 2. Self Hosting a Server
+### <Icon name="laptop" color="var(--sl-color-text-accent)" /> 2. Self Hosting Method A: Port Forwarding
 
-If you prefer to host a server on your own computer, check out [this tutorial](https://www.youtube.com/watch?v=sg91I4vg7ew) for step-by-step instructions. You will need to refer to the <a href="/Elysium-Days/howtoinstall/serverinstallation">Server Installation</a> section on the wiki for the server pack.
+If you prefer to host a server on your own computer, refer to the <a href="/Elysium-Days-Wiki/howtoinstall/serverinstallation">Server Installation</a> part of the wiki for step-by-step instructions.
 
 <Aside type="caution">
 
@@ -34,7 +34,7 @@ If you're in the CGNAT pool, then you can’t port forward to use this method to
 
 Even if you can, port forwarding is not so safe as you will have to give your IP to someone while a port on your router is open.
 
-**Though you can use <a href="/Elysium-Days/guides/playingmultiplayer/#-3-using-self-hosting--zerotier">Method 3</a> to work around this.**
+**Though you can use <a href="/Elysium-Days-Wiki/guides/playingmultiplayer/#-3-using-self-hosting--zerotier">Method 3</a> to work around this.**
 
 </Aside>
 
@@ -53,11 +53,11 @@ Even if you can, port forwarding is not so safe as you will have to give your IP
 
 ---
 
-### <Icon name="window" color="var(--sl-color-text-accent)" /> 3. Using Self Hosting + ZeroTier
+### <Icon name="window" color="var(--sl-color-text-accent)" /> 3. Self Hosting Method B: ZeroTier
 
-First create a Fabric server with [this tutorial](https://www.youtube.com/watch?v=sg91I4vg7ew) and refer to the <a href="/Elysium-Days/howtoinstall/serverinstallation">Server Installation</a> section for installing Elysium Days on it. Then you will have to install ZeroTier and create a network. Then copy the network ID and give it to your friend, they will right click the system tray icon of ZeroTier and join your network.
+First create a Fabric server with the <a href="/Elysium-Days/howtoinstall/serverinstallation">Server Installation</a> section of the wiki for installing Elysium Days on it. Then you will have to install ZeroTier and create a network. Then copy the network ID and give it to your friend, they will right click the system tray icon of ZeroTier and join your network.
 
-After your friend joins your network authorize them on the control panel, then you will copy your ZT-IP and put it in server.properties, and send it to your friend by adding `:25565` on the end of the IP (This depends on what port you set in the server.properties, by default it is 25565) The final result should look something like `??.???.???.???:25565`
+After your friend joins your network authorize them on the control panel, and send it to your friend by adding `:25565` on the end of the IP (This depends on what port you set in the server.properties, by default it is 25565) The final result should look something like `??.???.???.???:25565`
 
 ✅ Pros
 
@@ -65,7 +65,7 @@ After your friend joins your network authorize them on the control panel, then y
 - You will store your files locally.
 - Works even if you're in the CGNAT Pool.
 - No need to open ports on your router that risks security.
-- No one except the people in your ZeroTier network will be able to join, making it even safer.
+- No one except the people in your ZeroTier network will be able to join, but makes it possible for people in your ZeroTier network to access most stuff in your network, such as self-hosted apps.
 - Unlike Cloudflared (Method 4) the IP is always the same.
 
 ❌ Cons
@@ -87,8 +87,8 @@ This method allows you to host a server without port forwarding. Simply:
 
 ✅ Pros
 
-- Safer than the Essential Mod.
-- Has very minimal lag.
+- Safer than the [Essential Mod](https://modrinth.com/mod/essential).
+- Has minimal lag compared to E4MC as Cloudflare's servers are all across the world
 - No need for server specific configuration making it easier to use.
 - No port forwarding required.
 
@@ -97,4 +97,4 @@ This method allows you to host a server without port forwarding. Simply:
 - The IP changes every time the host leaves.
 - Server shuts down when the host leaves the world, meaning it's not 24/7.
 - Requires everyone to have an original Minecraft account.
-  - Although it can be avoided by unchecking the `Online Mode` option on the `Open to LAN` screen.
+  - Although it can be avoided by unchecking the `Online Mode` option on the `Open to LAN` screen. (Keep in mind this will make impersonation possible on your server, whitelist and OP entries by name become spoofable in offline mode)

@@ -2,16 +2,28 @@
 title: Server Installation
 ---
 
-import { Aside } from '@astrojs/starlight/components';
+import { Aside, Icon } from '@astrojs/starlight/components';
 
-To set up Elysium Days on a server, or for an unsupported launcher:
+### <Icon name="add-document" color="var(--sl-color-text-accent)" /> Getting the Server Files
 
 1. Download the [latest release](https://modrinth.com/modpack/elysium-days/versions) of Elysium Days.
 2. Visit [.mrpack to ZIP](https://jamie.codeberg.page/mrpack-to-zip/@master/) and upload the .mrpack file you downloaded.
 3. Click `Download`, and you'll get the modpack files as a `.zip` file.
 4. Excluding `resourcepacks` and `shaderpacks` folder, add the folders `mods`, `datapacks` and `config` to your server.
-   - (If you're trying to install the modpack to an unsupported launcher you will want to include everything with no exceptions.)
 5. That's it!
+
+***
+
+### <Icon name="laptop" color="var(--sl-color-text-accent)" /> Creating A Fabric Server (Hosted on your PC)
+
+<sub>If you prefer a video tutorial please check out [this video](https://www.youtube.com/watch?v=sg91I4vg7ew).</sub>
+
+1. Download the [Fabric Installer](https://fabricmc.net/use/installer/) and launch it, once you're in choose the `Server` tab. Choose Fabric 1.21.1 and make the loader version the same as the latest Elysium Days, you can check which from your launcher.
+2. Choose a directory to install the server on and click `Install`, it will tell you server successfully installed and that you should download the server jar, click `Download Server Jar`, then click `Generate Launch Scripts` after replacing -Xmx2G on the command with -Xmx6G once it finishes click `Done`
+3. Close the installer and go to the directory you picked on the installer, and run the file `start.bat` if you're on Windows or `start.sh` if you're on Linux, once it's done extracting the files it will pause, you need to open the file `eula.txt` and set it's contents to `eula=true`
+4. Now you have to run the same file again and let it finish installing. 
+5. That's it! If you want a panel to manage your server launch the file `fabric-server-launch.jar`. If you get an error saying `Runtime only recognizes class file versions up to 61.0` make sure you're launching the file with Java 21 or higher.
+6. For being able to use this server to play with your friends, refer to the <a href="/Elysium-Days-Wiki/guides/playingmultiplayer">Playing Multiplayer</a> section of the wiki.
 
 ***
 

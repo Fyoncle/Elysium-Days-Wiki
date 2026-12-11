@@ -1,9 +1,7 @@
-// @ts-check
 import catppuccin from "@catppuccin/starlight";
 import { defineConfig } from "astro/config";
 import Icons from "starlight-plugin-icons";
 import UnoCSS from "unocss/astro";
-// https://astro.build/config
 
 export default defineConfig({
   site: "https://wiki.fyoncle.com",
@@ -82,6 +80,16 @@ export default defineConfig({
                 label: "Server Installation",
                 slug: "howtoinstall/serverinstallation",
               },
+              {
+                icon: "i-basil:folder-user-solid",
+                label: "Manual Installation",
+                slug: "howtoinstall/manualinstallation",
+              },
+              {
+                icon: "i-basil:refresh-solid",
+                label: "Updating The Modpack",
+                slug: "howtoinstall/updatingthemodpack",
+              },
             ],
           },
           {
@@ -101,11 +109,6 @@ export default defineConfig({
                 icon: "i-basil:user-plus-solid",
                 label: "Playing Multiplayer",
                 slug: "guides/playingmultiplayer",
-              },
-              {
-                icon: "i-basil:add-solid",
-                label: "Recommended Tweaks",
-                slug: "guides/recommendedtweaks",
               },
               {
                 icon: "i-basil:gamepad-solid",

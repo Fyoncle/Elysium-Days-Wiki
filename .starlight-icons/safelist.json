@@ -1,13 +1,14 @@
 [
-  "i-basil:add-solid",
   "i-basil:download-solid",
   "i-basil:explore-solid",
+  "i-basil:folder-user-solid",
+  "i-basil:gamepad-solid",
   "i-basil:heart-solid",
   "i-basil:info-rect-solid",
   "i-basil:notification-solid",
+  "i-basil:refresh-solid",
   "i-basil:save-solid",
   "i-basil:server-solid",
   "i-basil:star-solid",
-  "i-basil:user-plus-solid",
-  "i-basil:gamepad-solid"
+  "i-basil:user-plus-solid"
 ]
