@@ -109,6 +109,10 @@
   border-inline-end: 0;
 }
 
+header.header {
+  border-bottom: none !important;
+}
+
 .sidebar-content {
   display: flex;
   flex-direction: column;
